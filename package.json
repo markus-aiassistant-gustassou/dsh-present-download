@@ -1,0 +1,46 @@
+{
+  "name": "dsh-present-download",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Adds a Download button to files presented in the chat, saving them to the browser or phone instead of opening them on the server desktop.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "locale/*.json",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "author": "Markus AI Assistant",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/markus-aiassistant-gustassou/dsh-present-download.git"
+  }
+}

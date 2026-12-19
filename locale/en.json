@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Chat file download",
+    "description": "Adds a Download button to files presented in the chat so they can be saved on the phone or browser."
+  }
+}

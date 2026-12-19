@@ -1,0 +1,4 @@
+# A linha que este bundle instala. Sem configurações de usuário.
+- insert:
+    - id: present-download
+      name: 'dsh-present-download'
